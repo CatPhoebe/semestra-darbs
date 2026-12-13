@@ -11,9 +11,9 @@ from matplotlib.figure import Figure
 class Station():
     def __init__(self, name, lat, long, elev):
         self.name = name
-        self.lat = lat
-        self.long = long
-        self.elev = elev
+        self.lat = int(lat)
+        self.long = int(long)
+        self.elev = float(elev)
 
     def coord_to_str(self, coord):
         s = str(coord % 100) + '″'

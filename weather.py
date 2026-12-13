@@ -66,7 +66,6 @@ class ParamGroupBox(CollapsibleGroupBox):
         super().__init__(title, checkable, is_checked)
 
         # grupas elementi
-        #self.lbl_color = QtWidgets.QLabel("krāsa:")
         self.lbl_fmt = QtWidgets.QLabel("stils:")
         self.lbl_lw = QtWidgets.QLabel("platums:")
         self.lbl_legend = QtWidgets.QLabel("leģenda:")
@@ -521,7 +520,7 @@ class MainWindow(Window):
         self.lbl_station_long = QtWidgets.QLabel('')
         self.lbl_station_elev = QtWidgets.QLabel('')
 
-        self.lbl_datetime = QtWidgets.QLabel('')#, alignment=QtCore.Qt.AlignCenter)
+        self.lbl_datetime = QtWidgets.QLabel('')
         self.lbl_datetime.setStyleSheet('font-size: 10px')
 
         self.lbl_temperature = QtWidgets.QLabel('')

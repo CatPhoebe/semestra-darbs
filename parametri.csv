@@ -1,0 +1,31 @@
+﻿_id,ABBREVIATION,EN_DESCRIPTION,LV_DESCRIPTION,SCALE,LOWER_LIMIT,UPPER_LIMIT,MEASUREMENT_UNIT
+1,HATMN,The hourly minimum of air temperature,Stundas minimālā gaisa temperatūra,0.01,-50,50,°C
+2,HPRAB,The total amount of precipitation within an hour,Stundas kopējais nokrišņu daudzums,0.1,0,250,mm
+3,HPRSL,The hourly average atmospheric pressure at sea level,Stundas vidējais atmosfēras spiediens jūras līmenī,0.1,900,1100,hPa
+4,HRLH,The hourly average relative humidity,Stundas vidējais relatīvais gaisa mitrums,1,10,100,%
+5,HSNOW,The hourly average snow depth,Stundas vidējais sniega segas biezums,1,0,150,cm
+6,HTDRY,The hourly average air temperature,Stundas vidējā gaisa temperatūra,0.01,-50,50,°C
+7,HWDAV,The hourly average wind direction,Stundas vidējais vēja virziens,1,0,999,°
+8,HWDMX,The direction of the hourly maximum wind gusts,Stundas maksimālo vēja brāzmu virziens,1,0,360,°
+9,HWNDS,The hourly average wind speed,Stundas vidējais vēja ātrums,0.1,0,60,m/s
+10,VSBAV,The hourly average meteorological visibility,Stundas vidējā meteoroloģiskā redzamība,1,0,100000,m
+11,WNS10,Average wind speed during the observation time,Vidējais vēja ātrums novērojumu termiņā,0.1,0,60,m/s
+12,WPGST,Maximum wind gusts during the observation time,Maksimālās vēja brāzmas novērojumu termiņā,0.1,0,60,m/s
+13,VSBA,Meteorological visibility during the observation time,Meteoroloģiskā redzamība novērojumu termiņā,1,0,100000,m
+14,SNOWA,Snow depth during the observation time,Sniega segas biezums novērojumu termiņā,1,0,150,cm
+15,WNDD10,Average wind direction during the observation time,Vidējais vēja virziens novērojumu termiņā,1,0,999,°
+16,PHENO,Atmospheric phenomena,Atmosfēras parādības,1,,,code
+17,PRSL,Atmospheric pressure at sea level during the observation time,Atmosfēras spiediens jūras līmenī novērojumu termiņā,0.1,900,1100,hPa
+18,RLH,Relative humidity during the observation time,Relatīvais gaisa mitrums novērojumu termiņā,1,10,100,%
+19,TDRY,Air temperature during the observation time,Gaisa temperatūra novērojumu termiņā,0.1,-50,50,°C
+20,LI10I,The number of lightning strikes with current greater than 10 kA,"Zibens izlāžu skaits, kam strāva lielāka par 10kA",1,0,,count
+21,LICC,The number of cloud-cloud lightning strikes,Mākonis-mākonis zibens izlāžu skaits,1,0,,count
+22,LIGC,The number of cloud-ground lightning strikes,Mākonis-zeme zibens izlāžu skaits,1,0,,count
+23,LIMAXI,Maximum current of lightning strikes,Zibens izlāžu maksimālā strāva,0.01,-1000,1000,kA
+24,LITOT,The total number of lightning strikes,Kopējais zibens izlāžu skaits,1,0,,count
+25,HATMX,The hourly maximum of air temperature,Stundas maksimālā gaisa temperatūra,0.01,-50,50,°C
+26,HWSMX,The hourly maximum wind gusts,Stundas maksimālās vēja brāzmas,0.1,0,60,m/s
+27,PRSS,Atmospheric pressure at station level during the observation time,Atmosfēras spiediens stacijas līmenī novērojumu termiņā,0.1,900,1065,hPa
+28,SAJT,Apparent temperature  during the observation time,Sajūtu temperatūra novērojumu termiņā,0.01,-75,75,°C
+29,CCTMX,The hourly maximum amount of cloud cover,Stundas maksimālais mākoņu daudzums,1,0,9,Oktas
+30,UVIL,Ultraviolet radiation index during the observation time,Ultravioletās radiācijas indekss novērojumu termiņā,1,0,12,index

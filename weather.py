@@ -253,6 +253,7 @@ class Window(QtWidgets.QWidget):
 
 
     # ----- datetime to qt datetime -----
+    # no GMT uz sistēmas laika joslu
     def dt_to_qtdt(self, dt):
         qt_dt = QtCore.QDateTime.fromString(dt, QtCore.Qt.ISODate)#'yyyy-MM-ddtHH:mm:ss')
         qt_dt.setTimeZone(QtCore.QTimeZone.UTC)

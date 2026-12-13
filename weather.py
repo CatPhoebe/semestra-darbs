@@ -215,7 +215,6 @@ class Window(QtWidgets.QWidget):
                 SELECT \"ABBREVIATION\", \"EN_DESCRIPTION\", \"LV_DESCRIPTION\", \"SCALE\", \
                 \"LOWER_LIMIT\", \"UPPER_LIMIT\", \"MEASUREMENT_UNIT\" \
                 FROM \"38b462ac-08b9-4168-9d6e-cbaedc2e775d\""
-        #        WHERE  \"ABBREVIATION\" NOT LIKE 'PHENO'"
         json = self.get_json(req)
 
         params = {}
